@@ -1,0 +1,25 @@
+{
+    "name": "contensio/plugin-short-links",
+    "label": "Link Shortener",
+    "description": "Create short URLs on your own domain (yourdomain.com/go/slug). Track click counts per link. Configurable URL prefix and redirect type (301 or 302). Admin link management with expiry dates.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\ShortLinks\\ShortLinksServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\ShortLinks\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": {
+        "placement": "tools",
+        "label": "Link Shortener",
+        "icon": "bi-link-45deg",
+        "route": "contensio-short-links.index",
+        "permission": "plugins.configure"
+    },
+    "removable": true
+}
